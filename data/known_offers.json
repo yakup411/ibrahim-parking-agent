@@ -3607,5 +3607,86 @@
         "link": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/7100-72206-0101-5270/",
         "latitude": 0.0,
         "longitude": 0.0
+    },
+    {
+        "source": "Gewobag",
+        "title": "Stellplätze/Garagen (Bezirk)",
+        "address": "Quäkerstr. 17, 13403 Berlin",
+        "price": "ab 65 €",
+        "link": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/7100-72206-0101-5245/",
+        "latitude": 0.0,
+        "longitude": 0.0
+    },
+    {
+        "source": "Gewobag",
+        "title": "Stellplätze/Garagen (Bezirk)",
+        "address": "Otisstr. 58, 13403 Berlin",
+        "price": "ab 65 €",
+        "link": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/7100-72206-1201-5177/",
+        "latitude": 0.0,
+        "longitude": 0.0
+    },
+    {
+        "source": "Gewobag",
+        "title": "Stellplätze/Garagen (Bezirk)",
+        "address": "Otisstr. 72, 13403 Berlin",
+        "price": "65 €",
+        "link": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/7100-72206-1401-5116/",
+        "latitude": 0.0,
+        "longitude": 0.0
+    },
+    {
+        "source": "Gewobag",
+        "title": "Stellplatz im Freien (Stellplatznr. 88)",
+        "address": "Otisstr. 58, 13403 Berlin",
+        "price": "65 €",
+        "link": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/7100-72206-1201-5188/",
+        "latitude": 0.0,
+        "longitude": 0.0
+    },
+    {
+        "source": "Gewobag",
+        "title": "Stellplatz im Freien (Stellplatznr. 60)",
+        "address": "Otisstr. 58, 13403 Berlin",
+        "price": "65 €",
+        "link": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/7100-72206-1201-5160/",
+        "latitude": 0.0,
+        "longitude": 0.0
+    },
+    {
+        "source": "Gewobag",
+        "title": "Stellplatz im Freien (Stellplatznr. 5)",
+        "address": "Otisstr. 72, 13403 Berlin",
+        "price": "65 €",
+        "link": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/7100-72206-1401-5105/",
+        "latitude": 0.0,
+        "longitude": 0.0
+    },
+    {
+        "source": "Gewobag",
+        "title": "Stellplatz im Freien (Stellplatznr. 68)",
+        "address": "Otisstr. 58, 13403 Berlin",
+        "price": "65 €",
+        "link": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/7100-72206-1201-5168/",
+        "latitude": 0.0,
+        "longitude": 0.0
+    },
+    {
+        "source": "Gewobag",
+        "title": "Stellplatz im Freien (Stellplatz im Freien)",
+        "address": "Otisstr. 58, 13403 Berlin",
+        "price": "95 €",
+        "link": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/7100-72206-1201-e-stellplatz/",
+        "latitude": 0.0,
+        "longitude": 0.0
+    },
+    {
+        "source": "Gewobag",
+        "title": "Stellplatz im Freien (Stellplatznr. 8)",
+        "address": "Otisstr. 72, 13403 Berlin",
+        "price": "65 €",
+        "link": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/7100-72206-1401-5108/",
+        "latitude": 0.0,
+        "longitude": 0.0
     }
 ]
