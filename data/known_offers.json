@@ -3868,5 +3868,32 @@
         "link": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/1000-00153-0106-5018/",
         "latitude": 0.0,
         "longitude": 0.0
+    },
+    {
+        "source": "Gewobag",
+        "title": "Stellplätze/Garagen (Bezirk)",
+        "address": "Danziger Str. 168, 10407 Berlin",
+        "price": "85 €",
+        "link": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/1000-00157-0203-5056/",
+        "latitude": 0.0,
+        "longitude": 0.0
+    },
+    {
+        "source": "Gewobag",
+        "title": "Stellplätze/Garagen (Bezirk)",
+        "address": "Danziger Str. 171, 10407 Berlin",
+        "price": "85 €",
+        "link": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/1000-00156-0102-5024/",
+        "latitude": 0.0,
+        "longitude": 0.0
+    },
+    {
+        "source": "Gewobag",
+        "title": "Stellplätze/Garagen (Bezirk)",
+        "address": "Kniprodestr. 115, 10407 Berlin",
+        "price": "85 €",
+        "link": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/1000-00157-0106-5016/",
+        "latitude": 0.0,
+        "longitude": 0.0
     }
 ]
