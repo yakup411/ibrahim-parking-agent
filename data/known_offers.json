@@ -3841,5 +3841,32 @@
         "link": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/7100-78550-0301-5001/",
         "latitude": 0.0,
         "longitude": 0.0
+    },
+    {
+        "source": "Gewobag",
+        "title": "Stellplätze/Garagen (Bezirk)",
+        "address": "Kniprodestr. 114A, 10407 Berlin",
+        "price": "85 €",
+        "link": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/1000-00157-0107-5023/",
+        "latitude": 0.0,
+        "longitude": 0.0
+    },
+    {
+        "source": "Gewobag",
+        "title": "Stellplätze/Garagen (Bezirk)",
+        "address": "Pasteurstr. 45, 10407 Berlin",
+        "price": "85 €",
+        "link": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/1000-00157-0501-5009/",
+        "latitude": 0.0,
+        "longitude": 0.0
+    },
+    {
+        "source": "Gewobag",
+        "title": "Stellplätze/Garagen (Bezirk)",
+        "address": "Erich-Boltze-Str. 18, 10407 Berlin",
+        "price": "85 €",
+        "link": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/1000-00153-0106-5018/",
+        "latitude": 0.0,
+        "longitude": 0.0
     }
 ]
